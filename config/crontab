@@ -1,0 +1,11 @@
+# OpenClaw 定时任务配置
+# 编辑后运行：crontab /Users/liuxinyi/.openclaw/config/crontab
+
+# 每日进化检查 - 每天 09:00
+0 9 * * * /Users/liuxinyi/.openclaw/scripts/daily-evolution.sh >> /tmp/evolution.log 2>&1
+
+# 心跳检查 - 每 30 分钟
+*/30 * * * * /Users/liuxinyi/.openclaw/scripts/heartbeat-check.sh >> /tmp/heartbeat.log 2>&1
+
+# 水产市场贡献家 - 每天 22:00 扫描对话，自动发布资产
+0 22 * * * cd ~/.openclaw/workspace && openclawmp contributor scan --hours 24 --mode ask >> /tmp/contributor.log 2>&1

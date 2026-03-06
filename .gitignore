@@ -1,0 +1,14 @@
+# 敏感信息
+credentials/
+*.env
+*.json
+!feishu-default-allowFrom.json
+
+# 临时文件
+*.log
+tmp/
+.cache/
+
+# 大文件
+node_modules/
+*.pid

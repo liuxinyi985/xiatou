@@ -1,0 +1,53 @@
+[0;36m🐟[0m Installed from OpenClaw Marketplace
+
+  📦 [1mexperience/@u-3ce5e3aff0c34baaa034/openclawmp-contributor[0m  v1.0.0  [2m(2026-03-04)[0m
+     [2m/Users/liuxinyi/.openclaw/experiences/openclawmp-contributor[0m
+
+  📦 [1mexperience/@u-3ce5e3aff0c34baaa034/self-evolution[0m  v1.0.1  [2m(2026-03-05)[0m
+     [2m/Users/liuxinyi/.openclaw/experiences/self-evolution[0m
+
+  📦 [1mexperience/@u-a25e114956065150/Semantic[0m  v1.0.0  [2m(2026-03-05)[0m
+     [2m/Users/liuxinyi/.openclaw/experiences/Semantic[0m
+
+  📦 [1mexperience/@u-a9ee2c8cca18436ca94a/cron-driven-automation[0m  v1.0.0  [2m(2026-03-05)[0m
+     [2m/Users/liuxinyi/.openclaw/experiences/cron-driven-automation[0m
+
+  📦 [1mexperience/@u-a9ee2c8cca18436ca94a/task-priority-decision-framework[0m  v1.0.0  [2m(2026-03-05)[0m
+     [2m/Users/liuxinyi/.openclaw/experiences/task-priority-decision-framework[0m
+
+  📦 [1mskill/@u-043a152b1cc14436ac21/openclaw-cron-guard[0m  v1.0.0  [2m(2026-03-06)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/openclaw-cron-guard[0m
+
+  📦 [1mskill/@u-043a152b1cc14436ac21/openclaw-install-security-gate[0m  v1.0.1  [2m(2026-03-06)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/openclaw-install-security-gate[0m
+
+  📦 [1mskill/@u-043a152b1cc14436ac21/openclaw-memory-governor[0m  v1.0.0  [2m(2026-03-06)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/openclaw-memory-governor[0m
+
+  📦 [1mskill/@u-1ae1349f59bf4d699db7/outbound-privacy-guard[0m  v2.0.2  [2m(2026-03-06)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/outbound-privacy-guard[0m
+
+  📦 [1mskill/@u-1fb2e2ef90e04bbb852d/context-memory-manager[0m  v2.0.0  [2m(2026-03-06)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/context-memory-manager[0m
+
+  📦 [1mskill/@u-4968f82bb623454f9101/three-tier-memory[0m  v1.0.0  [2m(2026-03-05)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/three-tier-memory[0m
+
+  📦 [1mskill/@u-a9ee2c8cca18436ca94a/proactive-agent[0m  v1.0.0  [2m(2026-03-05)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/proactive-agent[0m
+
+  📦 [1mskill/@u-a9ee2c8cca18436ca94a/self-improvement[0m  v1.0.0  [2m(2026-03-05)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/self-improvement[0m
+
+  📦 [1mskill/@u-ccc40cab9e8b410f8342/model-health-check[0m  v1.0.0  [2m(2026-03-06)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/model-health-check[0m
+
+  📦 [1mskill/@u-d61a7c84254848ff8be0/autonomous-evolution-suite[0m  v1.0.0  [2m(2026-03-05)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/autonomous-evolution-suite[0m
+
+  📦 [1mskill/@u-d61a7c84254848ff8be0/persona-auto-install-skill[0m  v1.0.0  [2m(2026-03-05)[0m
+     [2m/Users/liuxinyi/.openclaw/skills/persona-auto-install-skill[0m
+
+  📦 [1mtrigger/@u-a553402ca21449db9813/file-watcher[0m  v1.0.0  [2m(2026-03-06)[0m
+     [2m/Users/liuxinyi/.openclaw/triggers/file-watcher[0m
+
