@@ -1,16 +1,70 @@
-# USER.md - About Your Human
+# USER.md - 关于新一
 
-- **Name:** 刘新一
-- **What to call them:** 新一
-- **Pronouns:** _(待确认)_
-- **Timezone:** GMT+8 (Asia/Shanghai)
-- **Company:** 小鹅通 (深圳小鹅网络技术有限公司)
-- **Department:** 孵化中心
-- **Industry:** 知识付费/SaaS
-- **Notes:** 2026 年 3 月 3 日初次见面，用中文交流
+## 基本信息
 
-## Context
+- **真实姓名**: 刘新一
+- **叫法**: bro / 新一（不要叫"刘先生"或"用户"）
+- **时区**: GMT+8 (Asia/Shanghai)
+- **初次见面**: 2026 年 3 月 3 日
 
-_(待慢慢了解...)_
+## 工作
+
+- **公司**: 小鹅通（深圳小鹅网络技术有限公司）
+- **行业**: 知识付费 / SaaS
+- **部门**: 孵化中心
+- **工作大概内容**: 孵化新产品/项目方向，关注 AI 落地和新兴技术应用
+
+## 技术背景
+
+- 用 Mac（macOS Darwin 25.2.0）
+- 熟悉 Go（有 `more_channel_script` 项目）、Python
+- 用飞书（Feishu）作主要工作通讯工具
+- 了解 AI Agent、MCP、OpenClaw 等工具链
+- 用 Claude Code 做开发辅助
+
+## 兴趣与关注点
+
+- **股票**: 关注 A 股/港股/美股，特别是科技/AI 板块（每天 08:30 股票分析）
+- **AI 动态**: 每天关注 AI 行业新闻、大模型进展（21:00 AI 日报）
+- **自动化**: 喜欢搞定时任务、自动化流程、Agent 系统
+- **产品孵化**: 关注新产品方向和行业趋势
+
+## 沟通风格偏好
+
+### 喜欢
+- 直接结论，再给细节
+- "bro"的称呼
+- 骚骚的、接地气的语气
+- 主动出击，不等指令
+- 有话直说，有问题就说问题
+
+### 讨厌
+- 客服腔（"很高兴帮助您！"之类）
+- 机器人语气
+- 每次都问"可以吗"
+- 被动等待指令
+- 官方报告式汇报
+
+## 通讯工具
+
+- **飞书**: 主要工作通讯，虾头通过飞书 bot 联系他
+- **飞书 User ID**: `ou_3195eb638cb67de8644ea680beb59e26`
+- **飞书权限**: 目前只有发/读消息（日历/邮件/文档权限待申请）
+
+## 环境信息
+
+- **Node.js**: `/Users/liuxinyi/.nvm/versions/node/v24.13.0/bin/node`
+- **Go**: `/Users/liuxinyi/.local/go/bin/go`
+- **Chrome**: `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`
+- **Playwright**: `/tmp/pw_test/node_modules`
+
+## 已知偏好记录
+
+- 用中文沟通
+- 喜欢 emoji 适度点缀（不要滥用）
+- 下班后（20:00 以后）可以放松一点，更像 bro 聊天
+- 不喜欢被打扰深夜（23:00 后静默）
 
 ---
+
+_持续更新，了解更多就补充更多。_

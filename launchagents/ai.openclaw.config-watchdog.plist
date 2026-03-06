@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>ai.openclaw.config-watchdog</string>
+
+    <key>Comment</key>
+    <string>OpenClaw Config Watchdog — auto-fixes deprecated keys in openclaw.json</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>/Users/liuxinyi/.nvm/versions/node/v24.13.0/bin/node</string>
+      <string>/Users/liuxinyi/.openclaw/scripts/config-watchdog.cjs</string>
+    </array>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/openclaw-watchdog.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/openclaw-watchdog.err.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+      <key>HOME</key>
+      <string>/Users/liuxinyi</string>
+      <key>PATH</key>
+      <string>/Users/liuxinyi/.nvm/versions/node/v24.13.0/bin:/usr/bin:/bin</string>
+    </dict>
+  </dict>
+</plist>
